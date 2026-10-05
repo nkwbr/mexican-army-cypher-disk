@@ -2,7 +2,7 @@
 
 An interactive replica of the historical Mexican Army cipher disk, running entirely in your browser.
 
-**Live version:** https://nkwbr.github.io/cipher-disk/
+**Live version:** https://nkwbr.github.io/mexican-army-cypher-disk/
 
 ## Features
 
